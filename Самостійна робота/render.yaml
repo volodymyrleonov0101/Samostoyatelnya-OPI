@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: library-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+    healthCheckPath: /health
+    autoDeploy: true
